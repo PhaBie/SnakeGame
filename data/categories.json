@@ -1,0 +1,8 @@
+{
+  "categories": [
+    {"id": "grammar", "name": "Grammar", "color": "#4CAF50", "icon": "📝"},
+    {"id": "vocabulary", "name": "Vocabulary", "color": "#2196F3", "icon": "📚"},
+    {"id": "reading", "name": "Reading", "color": "#FF9800", "icon": "📖"},
+    {"id": "spelling", "name": "Spelling", "color": "#9C27B0", "icon": "✏️"}
+  ]
+}

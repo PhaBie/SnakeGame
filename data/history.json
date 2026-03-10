@@ -1,0 +1,40 @@
+[
+    {
+        "id": "game_69afe2a18737e8.88390608",
+        "date": "2026-03-10 10:21:37",
+        "winner": "1",
+        "turns": 1,
+        "board_size": 64,
+        "ended_early": true,
+        "players": [
+            {
+                "name": "1",
+                "score": 0,
+                "position": 0,
+                "color": "#e74c3c",
+                "emoji": "🔴"
+            },
+            {
+                "name": "2",
+                "score": 0,
+                "position": 0,
+                "color": "#3498db",
+                "emoji": "🔵"
+            },
+            {
+                "name": "3",
+                "score": 0,
+                "position": 0,
+                "color": "#2ecc71",
+                "emoji": "🟢"
+            },
+            {
+                "name": "4",
+                "score": 0,
+                "position": 0,
+                "color": "#f39c12",
+                "emoji": "🟡"
+            }
+        ]
+    }
+]
